@@ -1,0 +1,121 @@
+{
+  "metadata": {
+    "version": "1.1",
+    "sources": [
+      "Permenkes RI No. 28 Tahun 2019 (Angka Kecukupan Gizi Indonesia)",
+      "WHO Asia-Pacific BMI & Waist Circumference Guidelines",
+      "Kemenkes RI Klasifikasi IMT Dewasa & Gizi Geriatri",
+      "Gallagher et al. (Am J Clin Nutr) Healthy Body Fat Percentage Ranges"
+    ]
+  },
+  "bmi_standards": {
+    "adult_who_asia": {
+      "underweight_max": 18.4,
+      "normal_min": 18.5,
+      "normal_max": 22.9,
+      "overweight_max": 24.9
+    },
+    "adult_kemenkes": {
+      "severe_underweight_max": 16.9,
+      "underweight_max": 18.4,
+      "normal_min": 18.5,
+      "normal_max": 25.0,
+      "overweight_max": 27.0
+    },
+    "elderly_65_plus": {
+      "optimal_min": 23.0,
+      "optimal_max": 27.0
+    }
+  },
+  "waist_limit_cm": {
+    "male": 90.0,
+    "female": 80.0
+  },
+  "whtr_ideal_max": 0.5,
+  "akg_2019_reference": [
+    {
+      "age_group": "10 - 12 tahun",
+      "age_min": 10,
+      "age_max": 12,
+      "male": { "weight_kg": 36, "height_cm": 145, "energy_kcal": 2000 },
+      "female": { "weight_kg": 38, "height_cm": 147, "energy_kcal": 1900 },
+      "app_mode": "growth",
+      "note": "Masa pertumbuhan: hindari defisit kalori ketat; fokus gizi seimbang dan aktivitas fisik."
+    },
+    {
+      "age_group": "13 - 15 tahun",
+      "age_min": 13,
+      "age_max": 15,
+      "male": { "weight_kg": 50, "height_cm": 163, "energy_kcal": 2400 },
+      "female": { "weight_kg": 48, "height_cm": 156, "energy_kcal": 2050 },
+      "app_mode": "growth",
+      "note": "Masa pertumbuhan cepat remaja: gunakan acuan IMT/U dan utamakan protein serta kalsium."
+    },
+    {
+      "age_group": "16 - 18 tahun",
+      "age_min": 16,
+      "age_max": 18,
+      "male": { "weight_kg": 60, "height_cm": 168, "energy_kcal": 2650 },
+      "female": { "weight_kg": 52, "height_cm": 159, "energy_kcal": 2100 },
+      "app_mode": "growth",
+      "note": "Remaja akhir: kurangi minuman manis & gorengan, tanpa diet ekstrem."
+    },
+    {
+      "age_group": "19 - 29 tahun",
+      "age_min": 19,
+      "age_max": 29,
+      "male": { "weight_kg": 60, "height_cm": 168, "energy_kcal": 2650 },
+      "female": { "weight_kg": 55, "height_cm": 159, "energy_kcal": 2250 },
+      "app_mode": "adult",
+      "note": "Dewasa muda: metabolisme optimal; defisit kalori terukur sangat efektif mengecilkan perut."
+    },
+    {
+      "age_group": "30 - 49 tahun",
+      "age_min": 30,
+      "age_max": 49,
+      "male": { "weight_kg": 60, "height_cm": 166, "energy_kcal": 2550 },
+      "female": { "weight_kg": 56, "height_cm": 158, "energy_kcal": 2150 },
+      "app_mode": "adult",
+      "note": "Dewasa produktif: metabolisme mulai melambat & lemak viseral mudah naik; prioritaskan protein dan langkah harian."
+    },
+    {
+      "age_group": "50 - 64 tahun",
+      "age_min": 50,
+      "age_max": 64,
+      "male": { "weight_kg": 60, "height_cm": 166, "energy_kcal": 2150 },
+      "female": { "weight_kg": 56, "height_cm": 158, "energy_kcal": 1800 },
+      "app_mode": "adult",
+      "note": "Pra-lansia: jaga massa otot dengan protein cukup, serat tinggi, dan batasi gula/garam."
+    },
+    {
+      "age_group": "65 - 80 tahun",
+      "age_min": 65,
+      "age_max": 80,
+      "male": { "weight_kg": 58, "height_cm": 164, "energy_kcal": 1800 },
+      "female": { "weight_kg": 53, "height_cm": 157, "energy_kcal": 1550 },
+      "app_mode": "elderly",
+      "note": "Lansia: IMT optimal 23.0-27.0 untuk cegah penyusutan otot (sarkopenia); fokus kualitas protein & lingkar perut."
+    },
+    {
+      "age_group": "80+ tahun",
+      "age_min": 80,
+      "age_max": 120,
+      "male": { "weight_kg": 58, "height_cm": 164, "energy_kcal": 1600 },
+      "female": { "weight_kg": 53, "height_cm": 157, "energy_kcal": 1400 },
+      "app_mode": "elderly",
+      "note": "Lansia lanjut: fokus kecukupan energi, protein mudah cerna, hidrasi, dan hindari penurunan berat drastis."
+    }
+  ],
+  "body_fat_healthy_pct": {
+    "male": [
+      { "age_min": 13, "age_max": 39, "min_pct": 8, "max_pct": 19 },
+      { "age_min": 40, "age_max": 59, "min_pct": 11, "max_pct": 21 },
+      { "age_min": 60, "age_max": 120, "min_pct": 13, "max_pct": 24 }
+    ],
+    "female": [
+      { "age_min": 13, "age_max": 39, "min_pct": 21, "max_pct": 32 },
+      { "age_min": 40, "age_max": 59, "min_pct": 23, "max_pct": 33 },
+      { "age_min": 60, "age_max": 120, "min_pct": 24, "max_pct": 35 }
+    ]
+  }
+}

@@ -1,0 +1,1859 @@
+{
+  "brackets": [
+    {
+      "target_calories": 1300,
+      "label": "Rencana Anti-Buncit 1.300 kkal",
+      "portion_guide": "Porsi ringan: nasi/karbo 75-85g, protein 100g, sayur maksimal",
+      "macro_summary": {
+        "protein_g": 98,
+        "carbs_g": 136,
+        "fat_g": 40,
+        "fiber_g": 25
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Tinggi Protein & Serat Awal Minggu",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur rebus + Roti gandum utuh + Buah apel segar",
+              "calories": 310,
+              "protein_g": 15,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah/putih terkontrol + Dada ayam bakar tanpa kulit + Tumis brokoli & wortel minim minyak",
+              "calories": 470,
+              "protein_g": 34,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Edamame rebus + Teh hijau tawar hangat",
+              "calories": 130,
+              "protein_g": 10,
+              "fiber_g": 5
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Tahu putih kukus + Sayur bening bayam",
+              "calories": 390,
+              "protein_g": 31,
+              "fiber_g": 8
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Anti-Kembung & Rendah Natrium",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Oatmeal masak air + Potongan pisang + Telur rebus di samping",
+              "calories": 325,
+              "protein_g": 14,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Ikan kembung bakar + Sayur asem bening + Lalapan timun",
+              "calories": 455,
+              "protein_g": 29,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Buah pepaya potong segar + Kacang almond panggang tawar",
+              "calories": 145,
+              "protein_g": 6,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sop ayam bening banyak sayur (wortel, buncis, kol) + Tempe panggang air fryer",
+              "calories": 375,
+              "protein_g": 29,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Fokus Serat Larut & Probiotik Usus",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Greek yogurt plain tanpa gula + Potongan apel + Roti gandum panggang",
+              "calories": 310,
+              "protein_g": 17,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Gado-gado sayur komplit (telur, tahu, tempe, bumbu kacang tipis tanpa kerupuk) + Nasi/lontong kecil",
+              "calories": 470,
+              "protein_g": 23,
+              "fiber_g": 10
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jagung manis rebus tanpa margarin + Air putih dingin",
+              "calories": 130,
+              "protein_g": 4,
+              "fiber_g": 4
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sate taichan dada (tanpa kulit) + Capcay kuah udang & sayuran",
+              "calories": 390,
+              "protein_g": 36,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Protein Padat & Karbohidrat Kompleks",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur orak-arik bayam & tomat (1/2 sdt minyak) + Ubi jalar kukus",
+              "calories": 310,
+              "protein_g": 15,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah + Soto ayam bening (tanpa koya & kerupuk) + Ekstra suwiran dada & telur",
+              "calories": 470,
+              "protein_g": 31,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "1/2 buah alpukat potong polos + Perasan jeruk nipis",
+              "calories": 145,
+              "protein_g": 3,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Steak dada ayam panggang + Brokoli, buncis & kentang rebus",
+              "calories": 375,
+              "protein_g": 34,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Omega-3 Tinggi & Jaga Insulin Stabil",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Roti gandum isi alpukat tumbuk + Telur rebus + Kopi hitam/Americano tanpa gula",
+              "calories": 325,
+              "protein_g": 15,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Salmon/Ikan tongkol panggang + Tumis kangkung bawang putih + Tahu kukus",
+              "calories": 470,
+              "protein_g": 32,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jeruk segar + Edamame rebus",
+              "calories": 130,
+              "protein_g": 10,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Salad sayur hijau + Dada ayam panggang + Telur rebus (dressing wijen tipis)",
+              "calories": 375,
+              "protein_g": 32,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Menu Akhir Pekan Sehat & Tetap Nikmat",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Oatmeal gurih (masak kaldu ayam rendah garam) + Telur rebus + Daun bawang & sawi",
+              "calories": 310,
+              "protein_g": 17,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Pecel sayur + Dada ayam bakar + Tempe kukus + Nasi porsi setengah (tanpa rempeyek)",
+              "calories": 470,
+              "protein_g": 31,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.30",
+              "menu": "Semangka potong segar + Greek yogurt plain",
+              "calories": 130,
+              "protein_g": 11,
+              "fiber_g": 3
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Udang tumis bawang putih brokoli + Tahu putih kukus + Kentang rebus",
+              "calories": 390,
+              "protein_g": 29,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Reset Pencernaan & Persiapan Pekan Baru",
+          "total_calories": 1300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Telur rebus + Ubi kukus + Buah pepaya segar + Teh tawar hangat",
+              "calories": 310,
+              "protein_g": 13,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Nasi Padang versi sehat (1/2 nasi + Ayam pop + Daun singkong rebus + Timun, tanpa kuah gulai)",
+              "calories": 470,
+              "protein_g": 29,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Apel segar + Kacang almond panggang tawar",
+              "calories": 145,
+              "protein_g": 5,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Sayur bening bayam & jagung + Tempe panggang",
+              "calories": 375,
+              "protein_g": 31,
+              "fiber_g": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_calories": 1500,
+      "label": "Rencana Anti-Buncit 1.500 kkal",
+      "portion_guide": "Porsi defisit wanita/pria ringan: nasi/karbo 90-100g, protein 110g",
+      "macro_summary": {
+        "protein_g": 112,
+        "carbs_g": 158,
+        "fat_g": 47,
+        "fiber_g": 25
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Tinggi Protein & Serat Awal Minggu",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur rebus + Roti gandum utuh + Buah apel segar",
+              "calories": 360,
+              "protein_g": 17,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah/putih terkontrol + Dada ayam bakar tanpa kulit + Tumis brokoli & wortel minim minyak",
+              "calories": 540,
+              "protein_g": 39,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Edamame rebus + Teh hijau tawar hangat",
+              "calories": 150,
+              "protein_g": 11,
+              "fiber_g": 5
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Tahu putih kukus + Sayur bening bayam",
+              "calories": 450,
+              "protein_g": 36,
+              "fiber_g": 8
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Anti-Kembung & Rendah Natrium",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Oatmeal masak air + Potongan pisang + Telur rebus di samping",
+              "calories": 375,
+              "protein_g": 16,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Ikan kembung bakar + Sayur asem bening + Lalapan timun",
+              "calories": 525,
+              "protein_g": 34,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Buah pepaya potong segar + Kacang almond panggang tawar",
+              "calories": 165,
+              "protein_g": 7,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sop ayam bening banyak sayur (wortel, buncis, kol) + Tempe panggang air fryer",
+              "calories": 435,
+              "protein_g": 34,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Fokus Serat Larut & Probiotik Usus",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Greek yogurt plain tanpa gula + Potongan apel + Roti gandum panggang",
+              "calories": 360,
+              "protein_g": 20,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Gado-gado sayur komplit (telur, tahu, tempe, bumbu kacang tipis tanpa kerupuk) + Nasi/lontong kecil",
+              "calories": 540,
+              "protein_g": 26,
+              "fiber_g": 10
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jagung manis rebus tanpa margarin + Air putih dingin",
+              "calories": 150,
+              "protein_g": 5,
+              "fiber_g": 4
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sate taichan dada (tanpa kulit) + Capcay kuah udang & sayuran",
+              "calories": 450,
+              "protein_g": 41,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Protein Padat & Karbohidrat Kompleks",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur orak-arik bayam & tomat (1/2 sdt minyak) + Ubi jalar kukus",
+              "calories": 360,
+              "protein_g": 18,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah + Soto ayam bening (tanpa koya & kerupuk) + Ekstra suwiran dada & telur",
+              "calories": 540,
+              "protein_g": 36,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "1/2 buah alpukat potong polos + Perasan jeruk nipis",
+              "calories": 165,
+              "protein_g": 3,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Steak dada ayam panggang + Brokoli, buncis & kentang rebus",
+              "calories": 435,
+              "protein_g": 39,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Omega-3 Tinggi & Jaga Insulin Stabil",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Roti gandum isi alpukat tumbuk + Telur rebus + Kopi hitam/Americano tanpa gula",
+              "calories": 375,
+              "protein_g": 18,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Salmon/Ikan tongkol panggang + Tumis kangkung bawang putih + Tahu kukus",
+              "calories": 540,
+              "protein_g": 38,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jeruk segar + Edamame rebus",
+              "calories": 150,
+              "protein_g": 11,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Salad sayur hijau + Dada ayam panggang + Telur rebus (dressing wijen tipis)",
+              "calories": 435,
+              "protein_g": 38,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Menu Akhir Pekan Sehat & Tetap Nikmat",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Oatmeal gurih (masak kaldu ayam rendah garam) + Telur rebus + Daun bawang & sawi",
+              "calories": 360,
+              "protein_g": 20,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Pecel sayur + Dada ayam bakar + Tempe kukus + Nasi porsi setengah (tanpa rempeyek)",
+              "calories": 540,
+              "protein_g": 36,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.30",
+              "menu": "Semangka potong segar + Greek yogurt plain",
+              "calories": 150,
+              "protein_g": 12,
+              "fiber_g": 3
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Udang tumis bawang putih brokoli + Tahu putih kukus + Kentang rebus",
+              "calories": 450,
+              "protein_g": 34,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Reset Pencernaan & Persiapan Pekan Baru",
+          "total_calories": 1500,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Telur rebus + Ubi kukus + Buah pepaya segar + Teh tawar hangat",
+              "calories": 360,
+              "protein_g": 15,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Nasi Padang versi sehat (1/2 nasi + Ayam pop + Daun singkong rebus + Timun, tanpa kuah gulai)",
+              "calories": 540,
+              "protein_g": 34,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Apel segar + Kacang almond panggang tawar",
+              "calories": 165,
+              "protein_g": 6,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Sayur bening bayam & jagung + Tempe panggang",
+              "calories": 435,
+              "protein_g": 36,
+              "fiber_g": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_calories": 1700,
+      "label": "Rencana Anti-Buncit 1.700 kkal",
+      "portion_guide": "Porsi defisit anti-buncit standar: nasi/karbo 100-120g, protein 120-130g",
+      "macro_summary": {
+        "protein_g": 128,
+        "carbs_g": 178,
+        "fat_g": 53,
+        "fiber_g": 28
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Tinggi Protein & Serat Awal Minggu",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur rebus + Roti gandum utuh + Buah apel segar",
+              "calories": 410,
+              "protein_g": 19,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah/putih terkontrol + Dada ayam bakar tanpa kulit + Tumis brokoli & wortel minim minyak",
+              "calories": 610,
+              "protein_g": 45,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Edamame rebus + Teh hijau tawar hangat",
+              "calories": 170,
+              "protein_g": 13,
+              "fiber_g": 5
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Tahu putih kukus + Sayur bening bayam",
+              "calories": 510,
+              "protein_g": 40,
+              "fiber_g": 8
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Anti-Kembung & Rendah Natrium",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Oatmeal masak air + Potongan pisang + Telur rebus di samping",
+              "calories": 425,
+              "protein_g": 18,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Ikan kembung bakar + Sayur asem bening + Lalapan timun",
+              "calories": 595,
+              "protein_g": 38,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Buah pepaya potong segar + Kacang almond panggang tawar",
+              "calories": 185,
+              "protein_g": 7,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sop ayam bening banyak sayur (wortel, buncis, kol) + Tempe panggang air fryer",
+              "calories": 495,
+              "protein_g": 38,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Fokus Serat Larut & Probiotik Usus",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Greek yogurt plain tanpa gula + Potongan apel + Roti gandum panggang",
+              "calories": 410,
+              "protein_g": 22,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Gado-gado sayur komplit (telur, tahu, tempe, bumbu kacang tipis tanpa kerupuk) + Nasi/lontong kecil",
+              "calories": 610,
+              "protein_g": 30,
+              "fiber_g": 10
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jagung manis rebus tanpa margarin + Air putih dingin",
+              "calories": 170,
+              "protein_g": 5,
+              "fiber_g": 4
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sate taichan dada (tanpa kulit) + Capcay kuah udang & sayuran",
+              "calories": 510,
+              "protein_g": 47,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Protein Padat & Karbohidrat Kompleks",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur orak-arik bayam & tomat (1/2 sdt minyak) + Ubi jalar kukus",
+              "calories": 410,
+              "protein_g": 20,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah + Soto ayam bening (tanpa koya & kerupuk) + Ekstra suwiran dada & telur",
+              "calories": 610,
+              "protein_g": 40,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "1/2 buah alpukat potong polos + Perasan jeruk nipis",
+              "calories": 185,
+              "protein_g": 3,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Steak dada ayam panggang + Brokoli, buncis & kentang rebus",
+              "calories": 495,
+              "protein_g": 45,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Omega-3 Tinggi & Jaga Insulin Stabil",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Roti gandum isi alpukat tumbuk + Telur rebus + Kopi hitam/Americano tanpa gula",
+              "calories": 425,
+              "protein_g": 20,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Salmon/Ikan tongkol panggang + Tumis kangkung bawang putih + Tahu kukus",
+              "calories": 610,
+              "protein_g": 42,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jeruk segar + Edamame rebus",
+              "calories": 170,
+              "protein_g": 13,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Salad sayur hijau + Dada ayam panggang + Telur rebus (dressing wijen tipis)",
+              "calories": 495,
+              "protein_g": 42,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Menu Akhir Pekan Sehat & Tetap Nikmat",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Oatmeal gurih (masak kaldu ayam rendah garam) + Telur rebus + Daun bawang & sawi",
+              "calories": 410,
+              "protein_g": 22,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Pecel sayur + Dada ayam bakar + Tempe kukus + Nasi porsi setengah (tanpa rempeyek)",
+              "calories": 610,
+              "protein_g": 40,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.30",
+              "menu": "Semangka potong segar + Greek yogurt plain",
+              "calories": 170,
+              "protein_g": 14,
+              "fiber_g": 3
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Udang tumis bawang putih brokoli + Tahu putih kukus + Kentang rebus",
+              "calories": 510,
+              "protein_g": 38,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Reset Pencernaan & Persiapan Pekan Baru",
+          "total_calories": 1700,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Telur rebus + Ubi kukus + Buah pepaya segar + Teh tawar hangat",
+              "calories": 410,
+              "protein_g": 17,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Nasi Padang versi sehat (1/2 nasi + Ayam pop + Daun singkong rebus + Timun, tanpa kuah gulai)",
+              "calories": 610,
+              "protein_g": 38,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Apel segar + Kacang almond panggang tawar",
+              "calories": 185,
+              "protein_g": 6,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Sayur bening bayam & jagung + Tempe panggang",
+              "calories": 495,
+              "protein_g": 40,
+              "fiber_g": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_calories": 1900,
+      "label": "Rencana Anti-Buncit 1.900 kkal",
+      "portion_guide": "Porsi defisit aktif / maintenance: nasi/karbo 130-140g, protein 140g",
+      "macro_summary": {
+        "protein_g": 142,
+        "carbs_g": 200,
+        "fat_g": 59,
+        "fiber_g": 32
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Tinggi Protein & Serat Awal Minggu",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur rebus + Roti gandum utuh + Buah apel segar",
+              "calories": 455,
+              "protein_g": 21,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah/putih terkontrol + Dada ayam bakar tanpa kulit + Tumis brokoli & wortel minim minyak",
+              "calories": 685,
+              "protein_g": 50,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Edamame rebus + Teh hijau tawar hangat",
+              "calories": 190,
+              "protein_g": 14,
+              "fiber_g": 5
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Tahu putih kukus + Sayur bening bayam",
+              "calories": 570,
+              "protein_g": 45,
+              "fiber_g": 8
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Anti-Kembung & Rendah Natrium",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Oatmeal masak air + Potongan pisang + Telur rebus di samping",
+              "calories": 475,
+              "protein_g": 20,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Ikan kembung bakar + Sayur asem bening + Lalapan timun",
+              "calories": 665,
+              "protein_g": 43,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Buah pepaya potong segar + Kacang almond panggang tawar",
+              "calories": 210,
+              "protein_g": 8,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sop ayam bening banyak sayur (wortel, buncis, kol) + Tempe panggang air fryer",
+              "calories": 550,
+              "protein_g": 43,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Fokus Serat Larut & Probiotik Usus",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Greek yogurt plain tanpa gula + Potongan apel + Roti gandum panggang",
+              "calories": 455,
+              "protein_g": 25,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Gado-gado sayur komplit (telur, tahu, tempe, bumbu kacang tipis tanpa kerupuk) + Nasi/lontong kecil",
+              "calories": 685,
+              "protein_g": 33,
+              "fiber_g": 10
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jagung manis rebus tanpa margarin + Air putih dingin",
+              "calories": 190,
+              "protein_g": 6,
+              "fiber_g": 4
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sate taichan dada (tanpa kulit) + Capcay kuah udang & sayuran",
+              "calories": 570,
+              "protein_g": 52,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Protein Padat & Karbohidrat Kompleks",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur orak-arik bayam & tomat (1/2 sdt minyak) + Ubi jalar kukus",
+              "calories": 455,
+              "protein_g": 23,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah + Soto ayam bening (tanpa koya & kerupuk) + Ekstra suwiran dada & telur",
+              "calories": 685,
+              "protein_g": 45,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "1/2 buah alpukat potong polos + Perasan jeruk nipis",
+              "calories": 210,
+              "protein_g": 4,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Steak dada ayam panggang + Brokoli, buncis & kentang rebus",
+              "calories": 550,
+              "protein_g": 50,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Omega-3 Tinggi & Jaga Insulin Stabil",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Roti gandum isi alpukat tumbuk + Telur rebus + Kopi hitam/Americano tanpa gula",
+              "calories": 475,
+              "protein_g": 23,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Salmon/Ikan tongkol panggang + Tumis kangkung bawang putih + Tahu kukus",
+              "calories": 685,
+              "protein_g": 48,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jeruk segar + Edamame rebus",
+              "calories": 190,
+              "protein_g": 14,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Salad sayur hijau + Dada ayam panggang + Telur rebus (dressing wijen tipis)",
+              "calories": 550,
+              "protein_g": 48,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Menu Akhir Pekan Sehat & Tetap Nikmat",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Oatmeal gurih (masak kaldu ayam rendah garam) + Telur rebus + Daun bawang & sawi",
+              "calories": 455,
+              "protein_g": 25,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Pecel sayur + Dada ayam bakar + Tempe kukus + Nasi porsi setengah (tanpa rempeyek)",
+              "calories": 685,
+              "protein_g": 45,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.30",
+              "menu": "Semangka potong segar + Greek yogurt plain",
+              "calories": 190,
+              "protein_g": 15,
+              "fiber_g": 3
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Udang tumis bawang putih brokoli + Tahu putih kukus + Kentang rebus",
+              "calories": 570,
+              "protein_g": 43,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Reset Pencernaan & Persiapan Pekan Baru",
+          "total_calories": 1900,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Telur rebus + Ubi kukus + Buah pepaya segar + Teh tawar hangat",
+              "calories": 455,
+              "protein_g": 19,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Nasi Padang versi sehat (1/2 nasi + Ayam pop + Daun singkong rebus + Timun, tanpa kuah gulai)",
+              "calories": 685,
+              "protein_g": 43,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Apel segar + Kacang almond panggang tawar",
+              "calories": 210,
+              "protein_g": 7,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Sayur bening bayam & jagung + Tempe panggang",
+              "calories": 550,
+              "protein_g": 45,
+              "fiber_g": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_calories": 2100,
+      "label": "Rencana Anti-Buncit 2.100 kkal",
+      "portion_guide": "Porsi aktif / pria tinggi: nasi/karbo 150-160g, protein 150g",
+      "macro_summary": {
+        "protein_g": 158,
+        "carbs_g": 220,
+        "fat_g": 65,
+        "fiber_g": 35
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Tinggi Protein & Serat Awal Minggu",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur rebus + Roti gandum utuh + Buah apel segar",
+              "calories": 505,
+              "protein_g": 24,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah/putih terkontrol + Dada ayam bakar tanpa kulit + Tumis brokoli & wortel minim minyak",
+              "calories": 755,
+              "protein_g": 55,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Edamame rebus + Teh hijau tawar hangat",
+              "calories": 210,
+              "protein_g": 16,
+              "fiber_g": 5
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Tahu putih kukus + Sayur bening bayam",
+              "calories": 630,
+              "protein_g": 50,
+              "fiber_g": 8
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Anti-Kembung & Rendah Natrium",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Oatmeal masak air + Potongan pisang + Telur rebus di samping",
+              "calories": 525,
+              "protein_g": 22,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Ikan kembung bakar + Sayur asem bening + Lalapan timun",
+              "calories": 735,
+              "protein_g": 47,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Buah pepaya potong segar + Kacang almond panggang tawar",
+              "calories": 230,
+              "protein_g": 9,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sop ayam bening banyak sayur (wortel, buncis, kol) + Tempe panggang air fryer",
+              "calories": 610,
+              "protein_g": 47,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Fokus Serat Larut & Probiotik Usus",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Greek yogurt plain tanpa gula + Potongan apel + Roti gandum panggang",
+              "calories": 505,
+              "protein_g": 28,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Gado-gado sayur komplit (telur, tahu, tempe, bumbu kacang tipis tanpa kerupuk) + Nasi/lontong kecil",
+              "calories": 755,
+              "protein_g": 37,
+              "fiber_g": 10
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jagung manis rebus tanpa margarin + Air putih dingin",
+              "calories": 210,
+              "protein_g": 7,
+              "fiber_g": 4
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sate taichan dada (tanpa kulit) + Capcay kuah udang & sayuran",
+              "calories": 630,
+              "protein_g": 58,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Protein Padat & Karbohidrat Kompleks",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur orak-arik bayam & tomat (1/2 sdt minyak) + Ubi jalar kukus",
+              "calories": 505,
+              "protein_g": 25,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah + Soto ayam bening (tanpa koya & kerupuk) + Ekstra suwiran dada & telur",
+              "calories": 755,
+              "protein_g": 50,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "1/2 buah alpukat potong polos + Perasan jeruk nipis",
+              "calories": 230,
+              "protein_g": 4,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Steak dada ayam panggang + Brokoli, buncis & kentang rebus",
+              "calories": 610,
+              "protein_g": 55,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Omega-3 Tinggi & Jaga Insulin Stabil",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Roti gandum isi alpukat tumbuk + Telur rebus + Kopi hitam/Americano tanpa gula",
+              "calories": 525,
+              "protein_g": 25,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Salmon/Ikan tongkol panggang + Tumis kangkung bawang putih + Tahu kukus",
+              "calories": 755,
+              "protein_g": 52,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jeruk segar + Edamame rebus",
+              "calories": 210,
+              "protein_g": 16,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Salad sayur hijau + Dada ayam panggang + Telur rebus (dressing wijen tipis)",
+              "calories": 610,
+              "protein_g": 52,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Menu Akhir Pekan Sehat & Tetap Nikmat",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Oatmeal gurih (masak kaldu ayam rendah garam) + Telur rebus + Daun bawang & sawi",
+              "calories": 505,
+              "protein_g": 28,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Pecel sayur + Dada ayam bakar + Tempe kukus + Nasi porsi setengah (tanpa rempeyek)",
+              "calories": 755,
+              "protein_g": 50,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.30",
+              "menu": "Semangka potong segar + Greek yogurt plain",
+              "calories": 210,
+              "protein_g": 17,
+              "fiber_g": 3
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Udang tumis bawang putih brokoli + Tahu putih kukus + Kentang rebus",
+              "calories": 630,
+              "protein_g": 47,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Reset Pencernaan & Persiapan Pekan Baru",
+          "total_calories": 2100,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Telur rebus + Ubi kukus + Buah pepaya segar + Teh tawar hangat",
+              "calories": 505,
+              "protein_g": 21,
+              "fiber_g": 8
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Nasi Padang versi sehat (1/2 nasi + Ayam pop + Daun singkong rebus + Timun, tanpa kuah gulai)",
+              "calories": 755,
+              "protein_g": 47,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Apel segar + Kacang almond panggang tawar",
+              "calories": 230,
+              "protein_g": 8,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Sayur bening bayam & jagung + Tempe panggang",
+              "calories": 610,
+              "protein_g": 50,
+              "fiber_g": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_calories": 2300,
+      "label": "Rencana Anti-Buncit 2.300 kkal",
+      "portion_guide": "Porsi sangat aktif / olahraga rutin: nasi/karbo 170-185g, protein 165g",
+      "macro_summary": {
+        "protein_g": 172,
+        "carbs_g": 242,
+        "fat_g": 72,
+        "fiber_g": 38
+      },
+      "days": [
+        {
+          "day": 1,
+          "theme": "Tinggi Protein & Serat Awal Minggu",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur rebus + Roti gandum utuh + Buah apel segar",
+              "calories": 550,
+              "protein_g": 26,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah/putih terkontrol + Dada ayam bakar tanpa kulit + Tumis brokoli & wortel minim minyak",
+              "calories": 830,
+              "protein_g": 60,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Edamame rebus + Teh hijau tawar hangat",
+              "calories": 230,
+              "protein_g": 17,
+              "fiber_g": 5
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Tahu putih kukus + Sayur bening bayam",
+              "calories": 690,
+              "protein_g": 55,
+              "fiber_g": 9
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "theme": "Anti-Kembung & Rendah Natrium",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Oatmeal masak air + Potongan pisang + Telur rebus di samping",
+              "calories": 575,
+              "protein_g": 24,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Ikan kembung bakar + Sayur asem bening + Lalapan timun",
+              "calories": 805,
+              "protein_g": 52,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Buah pepaya potong segar + Kacang almond panggang tawar",
+              "calories": 255,
+              "protein_g": 10,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sop ayam bening banyak sayur (wortel, buncis, kol) + Tempe panggang air fryer",
+              "calories": 665,
+              "protein_g": 52,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "theme": "Fokus Serat Larut & Probiotik Usus",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Greek yogurt plain tanpa gula + Potongan apel + Roti gandum panggang",
+              "calories": 550,
+              "protein_g": 30,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Gado-gado sayur komplit (telur, tahu, tempe, bumbu kacang tipis tanpa kerupuk) + Nasi/lontong kecil",
+              "calories": 830,
+              "protein_g": 40,
+              "fiber_g": 11
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jagung manis rebus tanpa margarin + Air putih dingin",
+              "calories": 230,
+              "protein_g": 7,
+              "fiber_g": 4
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Sate taichan dada (tanpa kulit) + Capcay kuah udang & sayuran",
+              "calories": 690,
+              "protein_g": 63,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "theme": "Protein Padat & Karbohidrat Kompleks",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Telur orak-arik bayam & tomat (1/2 sdt minyak) + Ubi jalar kukus",
+              "calories": 550,
+              "protein_g": 27,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi merah + Soto ayam bening (tanpa koya & kerupuk) + Ekstra suwiran dada & telur",
+              "calories": 830,
+              "protein_g": 55,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "1/2 buah alpukat potong polos + Perasan jeruk nipis",
+              "calories": 255,
+              "protein_g": 4,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Steak dada ayam panggang + Brokoli, buncis & kentang rebus",
+              "calories": 665,
+              "protein_g": 60,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "theme": "Omega-3 Tinggi & Jaga Insulin Stabil",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.00 - 08.30",
+              "menu": "Roti gandum isi alpukat tumbuk + Telur rebus + Kopi hitam/Americano tanpa gula",
+              "calories": 575,
+              "protein_g": 27,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.00 - 13.30",
+              "menu": "Nasi putih porsi terukur + Salmon/Ikan tongkol panggang + Tumis kangkung bawang putih + Tahu kukus",
+              "calories": 830,
+              "protein_g": 58,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Jeruk segar + Edamame rebus",
+              "calories": 230,
+              "protein_g": 17,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Salad sayur hijau + Dada ayam panggang + Telur rebus (dressing wijen tipis)",
+              "calories": 665,
+              "protein_g": 58,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "theme": "Menu Akhir Pekan Sehat & Tetap Nikmat",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Oatmeal gurih (masak kaldu ayam rendah garam) + Telur rebus + Daun bawang & sawi",
+              "calories": 550,
+              "protein_g": 30,
+              "fiber_g": 6
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Pecel sayur + Dada ayam bakar + Tempe kukus + Nasi porsi setengah (tanpa rempeyek)",
+              "calories": 830,
+              "protein_g": 55,
+              "fiber_g": 10
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.30",
+              "menu": "Semangka potong segar + Greek yogurt plain",
+              "calories": 230,
+              "protein_g": 19,
+              "fiber_g": 3
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Udang tumis bawang putih brokoli + Tahu putih kukus + Kentang rebus",
+              "calories": 690,
+              "protein_g": 52,
+              "fiber_g": 7
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "theme": "Reset Pencernaan & Persiapan Pekan Baru",
+          "total_calories": 2300,
+          "meals": [
+            {
+              "slot": "Sarapan",
+              "time_hint": "07.30 - 09.00",
+              "menu": "Telur rebus + Ubi kukus + Buah pepaya segar + Teh tawar hangat",
+              "calories": 550,
+              "protein_g": 23,
+              "fiber_g": 9
+            },
+            {
+              "slot": "Makan Siang",
+              "time_hint": "12.30 - 14.00",
+              "menu": "Nasi Padang versi sehat (1/2 nasi + Ayam pop + Daun singkong rebus + Timun, tanpa kuah gulai)",
+              "calories": 830,
+              "protein_g": 52,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Camilan Sore",
+              "time_hint": "16.00",
+              "menu": "Apel segar + Kacang almond panggang tawar",
+              "calories": 255,
+              "protein_g": 9,
+              "fiber_g": 7
+            },
+            {
+              "slot": "Makan Malam",
+              "time_hint": "18.30 - 19.30",
+              "menu": "Pepes ikan kembung + Sayur bening bayam & jagung + Tempe panggang",
+              "calories": 665,
+              "protein_g": 55,
+              "fiber_g": 9
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "anti_buncit_guides": [
+    {
+      "id": "isi_piringku",
+      "icon": "chart.pie.fill",
+      "title": "Prinsip Piring Anti-Buncit (Isi Piringku)",
+      "summary": "1/2 piring sayur berserat, 1/4 protein tanpa lemak, 1/4 karbohidrat kompleks.",
+      "bullets": [
+        "Makan sayuran dan protein lebih dulu sebelum nasi untuk meredam lonjakan insulin.",
+        "Protein (30% kalori harian) menjaga massa otot dan meningkatkan efek kenyang hingga 4 jam.",
+        "Targetkan minimal 25-30g serat/hari — serat larut (oat, apel, pepaya, tempe, brokoli) terbukti membantu menurunkan lemak viseral."
+      ]
+    },
+    {
+      "id": "hindari_pemicu",
+      "icon": "exclamationmark.triangle.fill",
+      "title": "4 Pemicu Terbesar Perut Buncit & Kembung",
+      "summary": "Kenali kalori tersembunyi yang cepat menimbun lemak perut & menahan air.",
+      "bullets": [
+        "Kalori cair manis: es kopi susu gula aren, boba, es teh manis, dan soda (gula cair langsung diproses hati menjadi lemak viseral).",
+        "Gorengan tepung & minyak berulang: menyerap 100-200 kkal lemak jenuh ekstra per potong.",
+        "Natrium berlebih (>2.000mg/hari) dari mie instan, kuah bakso, dan kerupuk memicu retensi air sehingga perut tampak bengkak.",
+        "Makan porsi besar terlalu dekat dengan waktu tidur."
+      ]
+    },
+    {
+      "id": "tidur_jadwal",
+      "icon": "moon.stars.fill",
+      "title": "Jadwal Makan, Tidur & Hormon Kortisol",
+      "summary": "Kurang tidur meningkatkan kortisol yang mengarahkan penyimpanan lemak tepat ke perut.",
+      "bullets": [
+        "Usahakan makan malam selesai 2-3 jam sebelum tidur (misal pukul 19.00-19.30).",
+        "Terapkan jendela makan teratur 10-12 jam (misal 07.30 - 19.30) tanpa ngemil larut malam.",
+        "Tidur berkualitas 7-8 jam/malam dan penuhi air putih 35 ml × Berat Badan (kg) per hari."
+      ]
+    },
+    {
+      "id": "aktivitas_fisik",
+      "icon": "figure.walk",
+      "title": "Aktivitas Fisik Pendamping (Fakta Ilmiah)",
+      "summary": "Tidak ada 'spot reduction' (sit-up saja tidak membakar lemak perut); lemak perut turun lewat defisit kalori + gerak konsisten.",
+      "bullets": [
+        "Targetkan 8.000 - 10.000 langkah jalan cepat per hari (NEAT membakar 250-400 kkal tanpa membuat lapar berlebih).",
+        "Latihan beban ringan / bodyweight (squat, push-up, plank) 2-3x seminggu untuk menjaga metabolisme basal.",
+        "Evaluasi lingkar perut tiap 2 minggu di pagi hari sebelum makan — jauh lebih akurat daripada menimbang setiap hari."
+      ]
+    }
+  ],
+  "smart_swaps": [
+    {
+      "id": "swap_kopi",
+      "avoid_name": "Es Kopi Susu Gula Aren",
+      "avoid_kcal": 260,
+      "choose_name": "Es Americano / Kopi Susu Oat Tanpa Gula",
+      "choose_kcal": 45,
+      "saved_kcal": 215,
+      "reason": "Pangkas ~28g gula cair yang langsung memicu lemak viseral."
+    },
+    {
+      "id": "swap_teh",
+      "avoid_name": "Es Teh Manis (2 Gelas/Hari)",
+      "avoid_kcal": 220,
+      "choose_name": "Es Teh Tawar + Jeruk Nipis",
+      "choose_kcal": 5,
+      "saved_kcal": 215,
+      "reason": "Hemat 50g gula tambahan per hari tanpa mengurangi kesegaran."
+    },
+    {
+      "id": "swap_nasi_goreng",
+      "avoid_name": "Nasi Goreng Ayam Minyak",
+      "avoid_kcal": 580,
+      "choose_name": "Nasi 100g + Dada Ayam Bakar + Tumis Kangkung",
+      "choose_kcal": 405,
+      "saved_kcal": 175,
+      "reason": "Protein hampir 2x lebih tinggi, jauh lebih rendah minyak & natrium."
+    },
+    {
+      "id": "swap_padang",
+      "avoid_name": "Nasi Padang + Rendang + Kuah Gulai",
+      "avoid_kcal": 720,
+      "choose_name": "1/2 Nasi + Ayam Pop + Daun Singkong Rebus",
+      "choose_kcal": 445,
+      "saved_kcal": 275,
+      "reason": "Memangkas lemak jenuh santan pekat hingga 60%."
+    },
+    {
+      "id": "swap_ayam",
+      "avoid_name": "Ayam Geprek Tepung + Sambal Minyak",
+      "avoid_kcal": 410,
+      "choose_name": "Ayam Bakar Dada Tanpa Kulit + Lalapan",
+      "choose_kcal": 195,
+      "saved_kcal": 215,
+      "reason": "Bebas tepung goreng serap minyak, protein lebih bersih."
+    },
+    {
+      "id": "swap_gorengan",
+      "avoid_name": "Bakwan / Risoles Goreng (2 Buah)",
+      "avoid_kcal": 365,
+      "choose_name": "Edamame Rebus (100g) / 2 Telur Rebus",
+      "choose_kcal": 140,
+      "saved_kcal": 225,
+      "reason": "Mengganti lemak jenuh tepung dengan protein & serat tinggi."
+    },
+    {
+      "id": "swap_boba",
+      "avoid_name": "Boba Brown Sugar Milk Tea",
+      "avoid_kcal": 430,
+      "choose_name": "Air Kelapa Muda Murni / Teh Oolong 0%",
+      "choose_kcal": 58,
+      "saved_kcal": 372,
+      "reason": "Menghindari ~48g gula cair sekaligus menjaga hidrasi kalium."
+    },
+    {
+      "id": "swap_batagor",
+      "avoid_name": "Batagor Goreng + Bumbu Kacang",
+      "avoid_kcal": 575,
+      "choose_name": "Siomay Kukus (Banyak Tahu, Telur, Kol)",
+      "choose_kcal": 360,
+      "saved_kcal": 215,
+      "reason": "Proses kukus memangkas separuh lemak gorengan."
+    },
+    {
+      "id": "swap_jus_alpukat",
+      "avoid_name": "Jus Alpukat + Gula & SKM Cokelat",
+      "avoid_kcal": 390,
+      "choose_name": "1/2 Alpukat Potong Polos + Jeruk Nipis",
+      "choose_kcal": 160,
+      "saved_kcal": 230,
+      "reason": "Mendapat lemak baik MUFA & 6.7g serat tanpa bom gula SKM."
+    },
+    {
+      "id": "swap_martabak",
+      "avoid_name": "Martabak Manis Cokelat Keju (2 Potong)",
+      "avoid_kcal": 540,
+      "choose_name": "Roti Gandum + Pisang Panggang + Kayu Manis",
+      "choose_kcal": 230,
+      "saved_kcal": 310,
+      "reason": "Tetap manis alami dengan serat tinggi & rendah lemak jenuh."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+name: Build & Test KaloLens iOS (.ipa)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-package-ipa:
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode Project
+        run: xcodegen generate
+
+      - name: Run Unit Tests on iOS Simulator
+        run: |
+          SIM_ID=$(xcrun simctl list devices available -j | python3 -c '
+          import json, sys
+          data = json.load(sys.stdin)
+          for runtime, devices in sorted(data.get("devices", {}).items(), reverse=True):
+              if "iOS" not in runtime:
+                  continue
+              for d in devices:
+                  if d.get("isAvailable") and "iPhone" in d.get("name", ""):
+                      print(d["udid"])
+                      sys.exit(0)
+          ' || true)
+          echo "Using Simulator UDID: ${SIM_ID:-generic}"
+          if [ -n "$SIM_ID" ]; then
+            xcodebuild test \
+              -project KaloLens.xcodeproj \
+              -scheme KaloLens \
+              -destination "id=$SIM_ID" \
+              CODE_SIGNING_ALLOWED=NO
+          else
+            xcodebuild test \
+              -project KaloLens.xcodeproj \
+              -scheme KaloLens \
+              -destination 'platform=iOS Simulator,name=iPhone 16,OS=latest' \
+              CODE_SIGNING_ALLOWED=NO
+          fi
+
+      - name: Build Unsigned Release App for iOS Device
+        run: |
+          xcodebuild build \
+            -project KaloLens.xcodeproj \
+            -scheme KaloLens \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY=""
+
+      - name: Package Unsigned KaloLens.ipa (Sideload Ready)
+        run: |
+          mkdir -p Payload
+          cp -r build/Build/Products/Release-iphoneos/KaloLens.app Payload/
+          zip -r KaloLens-unsigned.ipa Payload
+          ls -lh KaloLens-unsigned.ipa
+
+      - name: Upload KaloLens.ipa Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KaloLens-iOS-IPA
+          path: KaloLens-unsigned.ipa
+
+      - name: Publish KaloLens-unsigned.ipa to GitHub Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v1.4.0"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" KaloLens-unsigned.ipa --clobber
+          else
+            gh release create "$TAG" KaloLens-unsigned.ipa \
+              --title "KaloLens v1.4.0 — Calm Botanical Wellness (.ipa)" \
+              --notes "100% Static Zero-Database iOS App (.ipa) siap pasang via Sideloadly / AltStore / Xcode. Dibangun otomatis dari branch main."
+          fi

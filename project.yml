@@ -1,0 +1,55 @@
+name: KaloLens
+options:
+  bundleIdPrefix: com.kalolens
+  deploymentTarget:
+    iOS: "16.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: false
+
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    TARGETED_DEVICE_FAMILY: "1"
+    SUPPORTS_MACCATALYST: NO
+    MARKETING_VERSION: "1.4.0"
+    CURRENT_PROJECT_VERSION: "4"
+
+targets:
+  KaloLens:
+    type: application
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: KaloLens
+        excludes:
+          - "**/*.md"
+          - "Info.plist"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kalolens.app
+        INFOPLIST_FILE: KaloLens/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_PREVIEWS: YES
+
+  KaloLensTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "16.0"
+    sources:
+      - path: KaloLensTests
+    dependencies:
+      - target: KaloLens
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kalolens.tests
+        GENERATE_INFOPLIST_FILE: YES
+
+schemes:
+  KaloLens:
+    build:
+      targets:
+        KaloLens: all
+        KaloLensTests: [test]
+    test:
+      targets:
+        - KaloLensTests
