@@ -369,14 +369,17 @@ struct FoodResultSheet: View {
                         }
                         Spacer()
                         Button(role: .destructive) {
-                            withAnimation { sideItems.remove(at: idx) }
+                            _ = withAnimation { sideItems.remove(at: idx) }
                         } label: {
                             Image(systemName: "xmark.circle.fill")
                                 .foregroundStyle(.secondary)
                         }
                     }
                     .padding(10)
-                    .background(KaloTheme.elevated(scheme), in: RoundedRectangle(cornerRadius: 14, style: .continuous))
+                    .background(
+                        RoundedRectangle(cornerRadius: 14, style: .continuous)
+                            .fill(KaloTheme.elevated(scheme))
+                    )
                 }
             }
         }
